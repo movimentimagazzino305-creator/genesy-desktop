@@ -1,11 +1,11 @@
 {
-  "version": "1.0.76",
-  "title": "Aggiornamento Genesy Desktop",
+  "version": "1.0.77",
+  "title": "Aggiornamento Sicurezza Genesy Desktop",
   "changelog": [
-    "Fix anti-omonimia e sicurezza esportazione Giobby",
-    "Rimozione proxy pubblico corsproxy.io e hardening",
-    "Fix ID numerici Giobby, cognomi e blocco doppio-clic"
+    "Hardening Electron splash sandbox e auto-updater HTTPS/SHA-256",
+    "Pulizia cache e sessione completa al logout",
+    "Hardening proxy Giobby e rimozione credenziali Cruscotto"
   ],
-  "createdAt": "2026-12-19T15:23:36.653Z",
-  "downloadUrl": "https://github.com/movimentimagazzino305-creator/genesy-desktop/releases/download/v1.0.76/Genesy_Desktop_Setup.exe"
+  "createdAt": "2026-12-20T08:30:31.098Z",
+  "downloadUrl": "https://github.com/movimentimagazzino305-creator/genesy-desktop/releases/download/v1.0.77/Genesy_Desktop_Setup.exe"
 }
